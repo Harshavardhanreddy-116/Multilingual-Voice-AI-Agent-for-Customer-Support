@@ -1,0 +1,67 @@
+{
+  "_note": "Sample orders for the demo. Not real customers.",
+  "orders": [
+    {
+      "order_id": "48213",
+      "customer_name": "Ravi",
+      "items": ["Cotton kurta (M)", "Linen trousers (32)"],
+      "amount": 1798,
+      "payment": "UPI",
+      "status": "Shipped",
+      "courier": "BlueDart",
+      "tracking_number": "BD7741902233",
+      "ordered_on": "2026-11-13",
+      "expected_delivery": "2026-11-18"
+    },
+    {
+      "order_id": "48377",
+      "customer_name": "Priya",
+      "items": ["Floral midi dress (S)"],
+      "amount": 1299,
+      "payment": "Cash on Delivery",
+      "status": "Packed",
+      "courier": null,
+      "tracking_number": null,
+      "ordered_on": "2026-11-16",
+      "expected_delivery": "2026-11-20"
+    },
+    {
+      "order_id": "47950",
+      "customer_name": "Arjun",
+      "items": ["Running shoes (UK 9)"],
+      "amount": 2499,
+      "payment": "Credit card",
+      "status": "Delivered",
+      "courier": "Delhivery",
+      "tracking_number": "DL5520017781",
+      "ordered_on": "2026-11-05",
+      "expected_delivery": "2026-11-09",
+      "delivered_on": "2026-11-09"
+    },
+    {
+      "order_id": "48402",
+      "customer_name": "Lakshmi",
+      "items": ["Silk saree", "Blouse piece"],
+      "amount": 3450,
+      "payment": "Debit card",
+      "status": "Placed",
+      "courier": null,
+      "tracking_number": null,
+      "ordered_on": "2026-11-17",
+      "expected_delivery": "2026-11-22"
+    },
+    {
+      "order_id": "47811",
+      "customer_name": "Imran",
+      "items": ["Denim jacket (L)"],
+      "amount": 1899,
+      "payment": "UPI",
+      "status": "Return requested",
+      "courier": "Ekart",
+      "tracking_number": "EK3319004412",
+      "ordered_on": "2026-10-30",
+      "expected_delivery": "2026-11-03",
+      "delivered_on": "2026-11-03"
+    }
+  ]
+}
